@@ -1,13 +1,9 @@
-# Websocket Impl
+# WebSocket Protocol
 
-WebSocket frame parser/builder.
+WebSocket Protocol — zero-dependency Python implementation.
 
 ## Usage
 
 ```bash
 python3 websocket_impl.py
 ```
-
-## License
-
-MIT
